@@ -1,0 +1,36 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package calculodepreciocondescuento;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author enriq
+ */
+public class Calculodepreciocondescuento {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Precio: ");
+        double precio = sc.nextDouble();
+        double descuento = 0;
+
+        if (precio > 500) descuento = 0.25;
+        else if (precio > 200) descuento = 0.20;
+        else if (precio > 100) descuento = 0.10;
+
+        double finalPrecio = precio - (precio * descuento);
+        System.out.println("Precio final: " + finalPrecio);
+    }
+}
+   run:
+Precio: 180
+Precio final: 162.0
+BUILD SUCCESSFUL (total time: 8 seconds) 
